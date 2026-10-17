@@ -1,2 +1,1 @@
-# Airtribe-HomeWorks-And-Projects
-Created to submit projects and homework for Airtribe
+Repo for practicing java and building small projects and applications
